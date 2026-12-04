@@ -84,14 +84,18 @@ isolated environment. See `src/monitoring/README.md` for full setup.
 ### Deployment Evidence
 
 **Automated CI/CD pipeline (GitHub Actions):**
-![CD Pipeline](docs\images\pipeline_actions.png)
+
+![CD Pipeline](docs/images/pipeline_actions.png)
 
 **Live Cloud Run revision:**
-![Cloud Run Console](docs\images\GCP.png)
+
+![Cloud Run Console](docs/images/GCP.png)
 
 **Live API responses:**
-![Info Endpoint](docs\images\UI.png)
-![Predict Endpoint](docs\images\prediction.png)
+
+![Info Endpoint](docs/images/UI.png)
+
+![Predict Endpoint](docs/images/prediction.png)
 
 > Note: The Cloud Run service is not kept continuously running to
 > avoid incurring idle costs. These screenshots were captured during
